@@ -664,7 +664,7 @@
     env.classList.remove("shake");
     void env.offsetWidth;
     env.classList.add("shake");
-    $("envelopeNote").textContent = "Not yet! Wait for 12:00. একটু ধৈর্য ধরো!";
+    $("envelopeNote").textContent = "Not yet! Wait for 12:00.";
   });
   $("toLetter").addEventListener("click", () => {
     $("finale").hidden = true;

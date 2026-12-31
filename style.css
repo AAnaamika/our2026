@@ -259,6 +259,7 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 .big-number.beat { animation: beat .9s both; }
 @keyframes beat { from { transform: scale(1.5); opacity: 0; } 25% { transform: none; opacity: 1; } }
 .greeting { position: relative; padding: 20px; text-align: center; text-shadow: 0 2px 14px #10152f; }
+.greeting .btn { margin-top: 28px; }
 .greeting .hny { font: 700 clamp(2.7rem, 12vw, 5.5rem)/1 var(--hand); }
 .greeting .year { font: 700 clamp(7rem, 34vw, 15rem)/.95 var(--hand); color: var(--marigold); }
 .greeting .bn { font: clamp(1.9rem, 8vw, 3.2rem)/1.4 "Galada", var(--text); margin-bottom: 28px; }

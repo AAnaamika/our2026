@@ -40,7 +40,7 @@ window.MEMORIES = {
       title: "বসন্ত উৎসব",
       hint: "লাল শাড়ি, হাতে ফুল, আর আমার চোখ শুধু তোমার দিকে।",
       captions: [
-        "লাল শাড়ি: ১, Tapu: ০",
+        "Red saree: 1, Tapu: 0",
         "Smile level: maximum",
         "Even the crayons approve of us",
       ],
@@ -61,14 +61,14 @@ window.MEMORIES = {
     { // photos-original/7
       date: "2026-08-13",
       place: "",
-      title: "ফুচকা, চা, and… ykwim",
-      hint: "ফুচকা first, ykwim later 😉",
+      title: "Fuchka, tea and… ykwim",
+      hint: "Fuchka first, ykwim later 😉",
       captions: [
         "Cosy corner, permanently reserved",
-        "No photos please, ফুচকা চলছে",
-        "চা in her hand, happiness on his face",
+        "No photos please, fuchka in progress",
+        "Tea in her hand, happiness on his face",
         "Mirror check, before the main event",
-        "Mask on, হাত কাঁধে",
+        "Mask on, hand on my shoulder",
       ],
     },
     { // photos-original/6
@@ -81,7 +81,7 @@ window.MEMORIES = {
         "Best seats: next to each other",
         "Spider-Man, meet your competition",
         "Pout level: expert",
-        "Blurry photo, clear memory. পানি খাও!",
+        "Blurry photo, clear memory",
       ],
     },
     { // photos-original/5
@@ -91,10 +91,10 @@ window.MEMORIES = {
       hint: "সেদিন তোমাকে এত সুন্দর লাগছিল, চোখ ফেরাতে পারিনি।",
       captions: [
         "Album cover, volume one",
-        "শাড়ি, ঝুমকা, চুলে ফুল। You looked unreal.",
+        "Saree, jhumka, flowers in your hair. You looked unreal.",
         "হাসি চাপার ব্যর্থ চেষ্টা",
         "Two adults. Allegedly.",
-        "Red wall, green window, আমরা দুজন",
+        "Red wall, green window, us",
       ],
     },
     { // photos-original/8
@@ -103,11 +103,11 @@ window.MEMORIES = {
       title: "The last page of 2026",
       hint: "We laughed a lot. Zero romance, full fun.",
       captions: [
-        "বছরের শেষ দিন, best company",
-        "ফুল হাতে, full ভাব",
+        "Last day of the year, best company",
+        "Flowers in hand, full attitude",
         "Photographer: Payel. Attitude: Tapu.",
         "Sleeping on flowers. Life goals.",
-        "Not waiting for food. পেট একদম full!",
+        "Not waiting for food. Completely full!",
       ],
     },
   ],
@@ -122,15 +122,15 @@ window.MEMORIES = {
 
   // Opens at midnight. Each line in quotes is one paragraph.
   letter: {
-    greeting: "আমার বাবুই,",
+    greeting: "Amar Babui,",
     paragraphs: [
       "2026 gave me a lot of days. The ones I keep going back to all have you in them.",
-      "কখনো শাড়ি, কখনো ফুচকা, কখনো শুধু পাশাপাশি বসে থাকা। তুমি থাকলেই দিনটা সুন্দর।",
-      "Thank you for every smile, every silly face and every photo you made me take again. নতুন বছরেও আমার পাশে থেকো।",
-      "Happy New Year, বাবুই.",
+      "Some days it was sarees, some days fuchka, some days just sitting side by side. Any day is beautiful when you are in it.",
+      "Thank you for every smile, every silly face and every photo you made me take again. Stay by my side in the new year too.",
+      "Happy New Year, Babui.",
     ],
-    signature: "তোমার Tapu",
+    signature: "Yours, Tapu",
   },
 
-  wishes: ["আরও অনেক দেখা", "আরও অনেক ফুচকা", "And many more photos for the next book"],
+  wishes: ["Many more days together", "A lot more fuchka", "And many more photos for the next book"],
 };
