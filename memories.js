@@ -88,10 +88,10 @@ window.MEMORIES = {
       date: "2026-10-18",
       place: "",
       title: "Durga Puja, Shoptomi",
-      hint: "চুলের ফুলটা কে ঠিক করে দিয়েছিল?",
+      hint: "সেদিন তোমাকে এত সুন্দর লাগছিল, চোখ ফেরাতে পারিনি।",
       captions: [
         "Album cover, volume one",
-        "Hair flower technician at work",
+        "শাড়ি, ঝুমকা, চুলে ফুল। You looked unreal.",
         "হাসি চাপার ব্যর্থ চেষ্টা",
         "Two adults. Allegedly.",
         "Red wall, green window, আমরা দুজন",
