@@ -101,7 +101,7 @@ window.MEMORIES = {
       date: "2026-12-31",
       place: "Batighar, Jamal Khan",
       title: "The last page of 2026",
-      hint: "We laughed a lot. Zero romance, full bakchodi.",
+      hint: "We laughed a lot. Zero romance, full fun.",
       captions: [
         "বছরের শেষ দিন, best company",
         "ফুল হাতে, full ভাব",
@@ -117,7 +117,7 @@ window.MEMORIES = {
   numbers: [
     { value: "1", label: "surprise visit" },
     { value: "2", label: "pujas together" },
-    { value: "∞", label: "bakchodi" },
+    { value: "∞", label: "fun" },
   ],
 
   // Opens at midnight. Each line in quotes is one paragraph.
