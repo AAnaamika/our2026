@@ -1,0 +1,4 @@
+photos-original/
+__pycache__/
+.claude/
+picks.json

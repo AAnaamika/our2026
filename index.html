@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#7d1f2a">
+<title>Our 2026</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Caveat:wght@500;700&family=Galada&family=Hind+Siliguri:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<div class="hud">
+  <button id="mute" class="mute" type="button" aria-pressed="false" hidden>Music on</button>
+  <div class="tag" role="timer" aria-label="Time until 2027"><small id="tagLabel">2027 in</small><b id="tagTime">--:--:--</b></div>
+</div>
+
+<div id="cover" class="cover">
+  <div id="coverArt" class="cover-art" aria-hidden="true"></div>
+  <div class="cover-label">
+    <h1 id="coverTitle"></h1>
+    <p id="coverSubtitle"></p>
+    <p id="coverNames" class="names"></p>
+  </div>
+  <button id="open" class="btn" type="button">Tap to open <span lang="bn">· খুলে দেখো</span></button>
+</div>
+
+<main id="book" inert>
+  <header class="intro">
+    <h2 id="introTitle"></h2>
+    <p>Open a memory. <span lang="bn">ছবিগুলো অপেক্ষা করছে।</span></p>
+  </header>
+  <div class="trail">
+    <svg id="thread" class="thread" aria-hidden="true"></svg>
+    <ol id="stacks" class="stacks"></ol>
+  </div>
+
+  <section class="numbers" aria-labelledby="numbersTitle">
+    <div id="numbersArt" class="numbers-art" aria-hidden="true"></div>
+    <h2 id="numbersTitle">Our year in numbers</h2>
+    <dl id="numbers"></dl>
+  </section>
+
+  <section id="envelopeSection" class="envelope-section">
+    <button id="envelope" class="envelope" type="button" aria-describedby="envelopeNote">
+      <span class="flap"></span><span class="seal" aria-hidden="true">♥</span><span class="sr">Open the letter</span>
+    </button>
+    <p id="envelopeNote" class="envelope-note" aria-live="polite">Opens at 12:00. <span lang="bn">উঁকি দেওয়া নিষেধ!</span></p>
+    <article id="letter" class="letter" tabindex="-1" hidden></article>
+    <button id="replay" class="btn" type="button" hidden>Replay fireworks</button>
+  </section>
+</main>
+
+<div id="meeting" class="meeting" role="dialog" aria-modal="true" aria-labelledby="meetingTitle" tabindex="-1" hidden>
+  <div id="meetingBody" class="meeting-body"></div>
+  <div class="meeting-bar">
+    <button id="closeMeeting" class="btn plain" type="button">Close</button>
+    <button id="nextMeeting" class="btn" type="button">Next memory</button>
+  </div>
+</div>
+
+<div id="viewer" class="viewer" role="dialog" aria-modal="true" aria-label="Photo" tabindex="-1" hidden>
+  <div id="viewerPhoto" class="viewer-photo"></div>
+  <p id="viewerCaption"></p>
+  <div class="viewer-bar">
+    <button id="prevPhoto" class="btn plain" type="button">Back</button>
+    <button id="closeViewer" class="btn plain" type="button">Close</button>
+    <button id="nextPhoto" class="btn plain" type="button">Next</button>
+  </div>
+</div>
+
+<div id="finale" class="finale" role="dialog" aria-modal="true" aria-label="Happy New Year" tabindex="-1" hidden>
+  <canvas id="sky"></canvas>
+  <div id="bigNumber" class="big-number" aria-live="assertive"></div>
+  <div id="greeting" class="greeting" hidden>
+    <p class="hny">Happy New Year</p>
+    <p class="year">2027</p>
+    <p class="bn" lang="bn">শুভ নববর্ষ ২০২৭</p>
+    <button id="toLetter" class="btn" type="button">Open your letter</button>
+  </div>
+</div>
+
+<script src="memories.js"></script>
+<script src="photos/manifest.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
