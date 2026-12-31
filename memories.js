@@ -12,7 +12,7 @@ window.MEMORIES = {
       date: "",
       place: "BGC Trust University",
       title: "Falgun, Saraswati Puja, us",
-      hint: "দুজনেই কমলা। প্ল্যান ছিল, নাকি কপাল?",
+      hint: "প্ল্যান করেই পরা: আমাদের প্রথম শাড়ি-পাঞ্জাবি একসাথে!",
       captions: [
         "Sunset colours, in human form",
         "Photobomb by: Tapu",
@@ -28,7 +28,7 @@ window.MEMORIES = {
       hint: "Guess who showed up without telling you?",
       captions: [
         "Flowers: received. Smile: unlimited.",
-        "খরগোশের কান, sponsored by Tapu",
+        "তোমার মাথার উপর আমার হাত, সবসময়",
         "Hydration is important, even mid-selfie",
         "He is explaining. She has left the chat.",
         "এই হাসিটা frame করার মতো",
@@ -75,7 +75,7 @@ window.MEMORIES = {
       date: "2026-09-17",
       place: "",
       title: "The Spider-Man date",
-      hint: "Did we watch the movie, or just take selfies?",
+      hint: "Did we really watch the movie, or did something else? 😏",
       captions: [
         "Spider-Man photobombed us",
         "Best seats: next to each other",
@@ -101,13 +101,13 @@ window.MEMORIES = {
       date: "2026-12-31",
       place: "Batighar, Jamal Khan",
       title: "The last page of 2026",
-      hint: "Bakchodi level: 100. No regrets.",
+      hint: "We laughed a lot. Zero romance, full bakchodi.",
       captions: [
         "বছরের শেষ দিন, best company",
-        "ফুলের পেছনে আরেকটা ফুল",
+        "ফুল হাতে, full ভাব",
         "Photographer: Payel. Attitude: Tapu.",
         "Sleeping on flowers. Life goals.",
-        "Waiting for food, thinking about food",
+        "Not waiting for food. পেট একদম full!",
       ],
     },
   ],
