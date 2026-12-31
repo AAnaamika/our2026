@@ -23,7 +23,7 @@ window.MEMORIES = {
     },
     { // photos-original/2
       date: "",
-      place: "A restaurant near your university",
+      place: "A restaurant near BGC Trust University",
       title: "The surprise visit",
       hint: "Guess who showed up without telling you?",
       captions: [
@@ -36,7 +36,7 @@ window.MEMORIES = {
     },
     { // photos-original/3
       date: "",
-      place: "Your campus",
+      place: "BGC Trust University",
       title: "বসন্ত উৎসব",
       hint: "লাল শাড়ি, হাতে ফুল, আর আমার চোখ শুধু তোমার দিকে।",
       captions: [
